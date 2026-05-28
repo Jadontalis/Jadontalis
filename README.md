@@ -30,4 +30,7 @@ __About Me__
   ![Alt Text](https://i.pinimg.com/originals/2f/09/72/2f09725e96897112eb248feae582ecaa.gif)
     </div>
 
+    
+<img width="769" height="769" alt="image" src="https://github.com/user-attachments/assets/de838738-cd0b-4a17-bddc-426826e7461e" />
+
 
