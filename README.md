@@ -9,7 +9,7 @@ __What I've Been Working On__
   
 * Full-stack Skijoring registration software with place for end users to create an account, register for events, and pay using the Square API for payment processing. The user-backend has an admin console for event managers to pull data from a PostgreSQL database and normalize that for run orders and internal spreadsheets.
 
-* Disc golf tracker software and hardware solution written in C and GO to leverage microcontroller and added modules. I am building a GO server to interpret the telemetry data of the incoming binary stream with Protobuf and then piping it through the GO server and HTTP POST to serve to end user. This is then saved with PostGIS and timescaleDB tracking live stats and managing/tracking user sessions. Subsequently data is saved via PostGIS in PostgreSQL for persistence.
+* Disc golf tracker software and hardware solution written in C, C++, and GO to leverage microcontroller and added modules. I am building a GO server to interpret the telemetry data of the incoming binary stream with Protobuf and then piping it through the GO server and HTTP POST to serve to end user. This is then saved with PostGIS and timescaleDB tracking live stats and managing/tracking user sessions. Subsequently data is saved via PostGIS in PostgreSQL for persistence.
 
 __Some Languages & Frameworks I Have Worked With Recently__
 * Java, C, JavaScript, Typescript, and GO. I would love to dive more into languages & frameworks like Ruby + Ruby on Rails, HTMX, and languages like, RUST and C++ to supplement my backend and low-level journey.
